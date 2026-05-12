@@ -1,4 +1,4 @@
-# Spring Boot DevOps Pipeline
+# DevOps Pipeline
 
 ## Overview
 DevOps pipeline implementation for a Spring Boot application focused on CI/CD automation, containerization, code quality analysis, and deployment workflows.
